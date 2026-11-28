@@ -20,6 +20,7 @@ Companion indexes: [data-structures](https://github.com/cartercpp/data-structure
 - [JEPA](https://github.com/cartercpp/JEPA)
 - [Convolutional Neural Network (CIFAR-10)](https://github.com/cartercpp/simple-cnn)
 - [Multilayer Convolutional Neural Network (Fashion-MNIST)](https://github.com/cartercpp/multilayer-cnn)
+- [PixelCNN (Autoregressive Pixel Generation)](https://github.com/cartercpp/pixel-cnn)
 - [Hypernetwork](https://github.com/cartercpp/hypernetwork)
 - [Hopfield Network](https://github.com/cartercpp/hopfield-network)
 - [RBF Network](https://github.com/cartercpp/rbf-network)
