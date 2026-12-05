@@ -22,6 +22,7 @@ Companion indexes: [data-structures](https://github.com/cartercpp/data-structure
 - [Multilayer Convolutional Neural Network (Fashion-MNIST)](https://github.com/cartercpp/multilayer-cnn)
 - [PixelCNN (Autoregressive Pixel Generation)](https://github.com/cartercpp/pixel-cnn)
 - [Hypernetwork](https://github.com/cartercpp/hypernetwork)
+- [Siamese Network](https://github.com/cartercpp/siamese-network)
 - [Hopfield Network](https://github.com/cartercpp/hopfield-network)
 - [RBF Network](https://github.com/cartercpp/rbf-network)
 - [Self-Organizing Map](https://github.com/cartercpp/self-organizing-map)
