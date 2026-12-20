@@ -53,6 +53,7 @@ Companion indexes: [data-structures](https://github.com/cartercpp/data-structure
 ### Reinforcement Learning & Game AI
 - [Maze AI (Q-Learning)](https://github.com/cartercpp/maze-ai-from-scratch)
 - [Deep Q-Network](https://github.com/cartercpp/deep-q-network)
+- [Pong DQN](https://github.com/cartercpp/pong-dqn)
 
 ### Natural Language Processing
 - [CBOW](https://github.com/cartercpp/cbow)
