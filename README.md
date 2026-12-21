@@ -16,6 +16,7 @@ Companion indexes: [data-structures](https://github.com/cartercpp/data-structure
 - [Extreme Learning Machine](https://github.com/cartercpp/extreme-learning-machine)
 - [Autoencoder](https://github.com/cartercpp/autoencoder)
 - [Variational Autoencoder (VAE)](https://github.com/cartercpp/variational-autoencoder)
+- [Restricted Boltzmann Machine](https://github.com/cartercpp/restricted-boltzmann-machine)
 - [Digits GAN (Conditional MNIST Generation)](https://github.com/cartercpp/digits-gan)
 - [Multilayer Convolutional Neural Network (Fashion-MNIST)](https://github.com/cartercpp/multilayer-cnn)
 - [PixelCNN (Autoregressive Pixel Generation)](https://github.com/cartercpp/pixel-cnn)
