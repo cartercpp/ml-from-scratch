@@ -56,6 +56,7 @@ Companion indexes: [data-structures](https://github.com/cartercpp/data-structure
 - [Deep Q-Network](https://github.com/cartercpp/deep-q-network)
 - [Pong DQN](https://github.com/cartercpp/pong-dqn)
 - [REINFORCE](https://github.com/cartercpp/REINFORCE)
+- [A2C Wordle Solver](https://github.com/cartercpp/a2c-wordle-solver)
 
 ### Natural Language Processing
 - [CBOW](https://github.com/cartercpp/cbow)
@@ -78,4 +79,5 @@ Companion indexes: [data-structures](https://github.com/cartercpp/data-structure
 - Implementations are standalone C++ projects (typically C++20/C++23; some use C++26). See each repository's README for build requirements.
 - No PyTorch, Eigen, or other ML libraries — just the language and the standard library.
 - Demo-only variants (digit classifier, heat map, quadrant softmax) are omitted in favor of the core algorithm repos.
+
 
