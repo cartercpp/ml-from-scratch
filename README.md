@@ -57,6 +57,7 @@ Companion indexes: [data-structures](https://github.com/cartercpp/data-structure
 - [Pong DQN](https://github.com/cartercpp/pong-dqn)
 - [REINFORCE](https://github.com/cartercpp/REINFORCE)
 - [A2C Wordle Solver](https://github.com/cartercpp/a2c-wordle-solver)
+- [Proximal Policy Optimization (PPO)](https://github.com/cartercpp/ppo)
 
 ### Natural Language Processing
 - [CBOW](https://github.com/cartercpp/cbow)
