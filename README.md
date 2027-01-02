@@ -59,6 +59,7 @@ Companion indexes: [data-structures](https://github.com/cartercpp/data-structure
 - [A2C Wordle Solver](https://github.com/cartercpp/a2c-wordle-solver)
 - [Proximal Policy Optimization (PPO)](https://github.com/cartercpp/ppo)
 - [Deep Deterministic Policy Gradient (DDPG) – Breakout](https://github.com/cartercpp/ddpg-breakout)
+- [PPO Gomoku](https://github.com/cartercpp/ppo-gomoku)
 
 ### Natural Language Processing
 - [CBOW](https://github.com/cartercpp/cbow)
